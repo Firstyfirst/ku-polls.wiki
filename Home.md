@@ -1,5 +1,5 @@
 write the detail later.
 
-[[Vision Statement]]
+[[Vision]]
 
 [[Requirements]]
