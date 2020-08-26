@@ -2,6 +2,6 @@
 
 This assignment involves conducting polls or surveys in the KU community. Although there are many online applications for making this action, they have limitations and unused features for instance Google From, Typeform, SurveyMonkey, SurveyPlanet etc. In consequence, this product is an own poll/survey application.
 
-[[### Vision]] - Statement that show the vision of the product.
+[[Vision]] - Statement that show the vision of the product.
 
-[[### Requirements]] - The requirement of the product.
+[[Requirements]] - The requirement of the product.
