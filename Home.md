@@ -5,3 +5,5 @@ This assignment involves conducting polls or surveys in the KU community. Althou
 [[Vision Statement]] - Statement that show the vision of the product.
 
 [[Requirements]] - The requirement of the product.
+
+[[Iteration 1 Plan]] - Planning page.
