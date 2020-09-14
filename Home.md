@@ -6,4 +6,6 @@ This assignment involves conducting polls or surveys in the KU community. Althou
 
 [[Requirements]] - The requirement of the product.
 
-[[Iteration 1 Plan]] - Planning page.
+[[Iteration 1 Plan]]
+
+[[Iteration 2 Plan]]
