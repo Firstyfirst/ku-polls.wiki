@@ -4,6 +4,12 @@ Add user authentication and restrict each user to 1 vote per poll.
 
 ## Features
 
+* Login and Logout for user.
+
+* User could revote.
+
+* The poll could show previous selection.
+
 ## Acceptance Criteria
 
 * All user could the list of polls and results.
@@ -14,6 +20,8 @@ Add user authentication and restrict each user to 1 vote per poll.
 
 * The web application will show their previous selection, If the user selects a poll that already voted.
 
-* There is the logging for the user
+* There is the logging for the user.
 
 ## Retrospective
+
+* TBA
