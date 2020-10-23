@@ -1,29 +1,19 @@
 ## Goal
 
-Add the end date time to the question polls and Improve appearance of each web page.
+Add user authentication and restrict each user to 1 vote per poll.
 
 ## Features
 
-* Each polls have their own end date time (The default is 1 day after the poll was published).
-
-* Each polls have their own "vote" and "result" link.
-
-* Each polls have their own "Back to List of Polls" link on the detail page and result page.
-
-* Show all published polls on index page.
-
 ## Acceptance Criteria
 
-* User could not see the polls if it is not published.
+* All user could the list of polls and results.
 
-* User could not vote after the polls out of date.
+* An unauthenticated user could not submit the a vote.
 
-* User is redirected to index page if the polls is not allowed.
+* The vote of the user will be the last update, if the user revote in voting period.
 
-* Index page show all published polls.
+* The web application will show their previous selection, If the user selects a poll that already voted.
+
+* There is the logging for the user
 
 ## Retrospective
-
-* Learn some syntax about decorating in html language.
-
-* Managing the external data.
